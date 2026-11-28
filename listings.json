@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-27T21:43:29Z",
+  "updated": "2026-11-28T20:38:58Z",
   "listings": [
     {
       "address": "1233 W 4th St Unit 2, Tempe, AZ 85281",
@@ -336,6 +336,34 @@
       "deal": "",
       "lat": 33.482504459267,
       "lng": -112.004127231757
+    },
+    {
+      "address": "305 S Hobson Unit 2, Mesa, AZ 85204",
+      "price": 1300,
+      "beds": 1,
+      "baths": 1,
+      "sqft": 500,
+      "status": "Active",
+      "type": "rent",
+      "photo": "https://cdn.resize.sparkplatform.com/az/1600x1200/true/20261128043334135246000000-o.jpg",
+      "url": "",
+      "deal": "4 units available \u00b7 Water, sewer & trash included",
+      "lat": 33.40949864054,
+      "lng": -111.818477686865
+    },
+    {
+      "address": "551 S Hobson Unit 5, Mesa, AZ 85204",
+      "price": 1200,
+      "beds": 1,
+      "baths": 1,
+      "sqft": 700,
+      "status": "Active",
+      "type": "rent",
+      "photo": "https://cdn.resize.sparkplatform.com/az/1600x1200/true/20261128023029171583000000-o.jpg",
+      "url": "",
+      "deal": "Water, sewer & trash included",
+      "lat": 33.404779559018,
+      "lng": -111.818388237161
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T20:38:58Z",
+  "updated": "2026-11-29T21:01:13Z",
   "listings": [
     {
       "address": "1233 W 4th St Unit 2, Tempe, AZ 85281",
@@ -101,7 +101,7 @@
     },
     {
       "address": "4227 N 26th St Unit B, Phoenix, AZ 85016",
-      "price": 1750,
+      "price": 1725,
       "beds": 1,
       "baths": 1,
       "sqft": 750,
@@ -347,7 +347,7 @@
       "type": "rent",
       "photo": "https://cdn.resize.sparkplatform.com/az/1600x1200/true/20261128043334135246000000-o.jpg",
       "url": "",
-      "deal": "4 units available \u00b7 Water, sewer & trash included",
+      "deal": "4 units available \u00b7 Pets OK",
       "lat": 33.40949864054,
       "lng": -111.818477686865
     },
@@ -361,7 +361,7 @@
       "type": "rent",
       "photo": "https://cdn.resize.sparkplatform.com/az/1600x1200/true/20261128023029171583000000-o.jpg",
       "url": "",
-      "deal": "Water, sewer & trash included",
+      "deal": "Available now \u00b7 Pets OK",
       "lat": 33.404779559018,
       "lng": -111.818388237161
     }

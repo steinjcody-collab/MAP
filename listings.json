@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T03:20:14Z",
+  "updated": "2026-12-02T11:26:00Z",
   "listings": [
     {
       "address": "1233 W 4th St Unit 2, Tempe, AZ 85281",
@@ -171,7 +171,7 @@
     },
     {
       "address": "30600 N Pima Rd Unit 19, Scottsdale, AZ",
-      "price": 7700,
+      "price": 7600,
       "beds": 5,
       "baths": 3.5,
       "sqft": 3272,
@@ -364,6 +364,20 @@
       "deal": "Available now \u00b7 Pets OK",
       "lat": 33.404779559018,
       "lng": -111.818388237161
+    },
+    {
+      "address": "12142 N 151st Dr, Surprise, AZ 85379",
+      "price": 2300,
+      "beds": 4,
+      "baths": 2,
+      "sqft": 1478,
+      "status": "Active",
+      "type": "rent",
+      "photo": "https://cdn.resize.sparkplatform.com/az/1600x1200/true/20261201214945160031000000-o.jpg",
+      "url": "",
+      "deal": "Available now \u00b7 Pets OK",
+      "lat": 33.594024264408,
+      "lng": -112.385820723015
     }
   ]
 }

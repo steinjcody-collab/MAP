@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T21:15:56Z",
+  "updated": "2026-12-05T20:59:55Z",
   "listings": [
     {
       "address": "1233 W 4th St Unit 2, Tempe, AZ 85281",
@@ -140,20 +140,6 @@
       "deal": "",
       "lat": 33.59658051457,
       "lng": -112.102052291675
-    },
-    {
-      "address": "1332 E Dunbar Dr, Phoenix, AZ 85042",
-      "price": 2400,
-      "beds": 4,
-      "baths": 2.5,
-      "sqft": 1464,
-      "status": "Active",
-      "type": "rent",
-      "photo": "https://photos.zillowstatic.com/fp/2f96593ea1ffe3e3de4163c02097c200-uncropped_scaled_within_1536_1152.webp",
-      "url": "https://www.zillow.com/homedetails/1332-E-Dunbar-Dr-Phoenix-AZ-85042/60047833_zpid/?view=public",
-      "deal": "",
-      "lat": 33.379075506505,
-      "lng": -112.05302663526
     },
     {
       "address": "803 N Park Ave, Casa Grande, AZ",
@@ -378,6 +364,20 @@
       "deal": "Available now \u00b7 Pets OK",
       "lat": 33.594024264408,
       "lng": -112.385820723015
+    },
+    {
+      "address": "305 S Hobson Unit 3, Mesa, AZ 85204",
+      "price": 1300,
+      "beds": 1,
+      "baths": 1,
+      "sqft": 500,
+      "status": "Active",
+      "type": "rent",
+      "photo": "https://cdn.resize.sparkplatform.com/az/1600x1200/true/20261128043334135246000000-o.jpg",
+      "url": "",
+      "deal": "4 units available \u00b7 Pets OK",
+      "lat": 33.40949864054,
+      "lng": -111.818477686865
     }
   ]
 }

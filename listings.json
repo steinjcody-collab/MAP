@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T20:59:28Z",
+  "updated": "2026-12-08T02:41:01Z",
   "listings": [
     {
       "address": "1233 W 4th St Unit 2, Tempe, AZ 85281",
@@ -378,6 +378,20 @@
       "deal": "4 units available \u00b7 Pets OK",
       "lat": 33.40949864054,
       "lng": -111.818477686865
+    },
+    {
+      "address": "9047 N 11th St Unit B, Phoenix, AZ 85020",
+      "price": 1400,
+      "beds": 2,
+      "baths": 1,
+      "sqft": 774,
+      "status": "Active",
+      "type": "rent",
+      "photo": "https://cdn.resize.sparkplatform.com/az/1600x1200/true/20261206223004802813000000-o.jpg",
+      "url": "",
+      "deal": "Available now \u00b7 Pets OK",
+      "lat": 33.568894852202,
+      "lng": -112.059410110291
     }
   ]
 }

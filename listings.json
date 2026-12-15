@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T04:01:31Z",
+  "updated": "2026-12-15T10:24:02Z",
   "listings": [
     {
       "address": "1233 W 4th St Unit 2, Tempe, AZ 85281",
@@ -366,7 +366,7 @@
       "lng": -112.385820723015
     },
     {
-      "address": "305 S Hobson Unit 3, Mesa, AZ 85204",
+      "address": "305 S Hobson Unit 4, Mesa, AZ 85204",
       "price": 1300,
       "beds": 1,
       "baths": 1,
@@ -375,7 +375,7 @@
       "type": "rent",
       "photo": "https://cdn.resize.sparkplatform.com/az/1600x1200/true/20261128043334135246000000-o.jpg",
       "url": "",
-      "deal": "4 units available \u00b7 Pets OK",
+      "deal": "Available January 1 \u00b7 Pets OK",
       "lat": 33.40949864054,
       "lng": -111.818477686865
     },
@@ -392,6 +392,20 @@
       "deal": "Available now \u00b7 Pets OK",
       "lat": 33.568894852202,
       "lng": -112.059410110291
+    },
+    {
+      "address": "305 S Hobson Unit 6, Mesa, AZ 85204",
+      "price": 1300,
+      "beds": 1,
+      "baths": 1,
+      "sqft": 500,
+      "status": "Active",
+      "type": "rent",
+      "photo": "https://cdn.resize.sparkplatform.com/az/1600x1200/true/20261128043334135246000000-o.jpg",
+      "url": "",
+      "deal": "Available January 1 \u00b7 Pets OK",
+      "lat": 33.40949864054,
+      "lng": -111.818477686865
     }
   ]
 }

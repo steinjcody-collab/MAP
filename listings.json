@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T21:26:53Z",
+  "updated": "2026-12-17T18:07:31Z",
   "listings": [
     {
       "address": "1233 W 4th St Unit 2, Tempe, AZ 85281",
@@ -406,6 +406,20 @@
       "deal": "Available January 1 \u00b7 Pets OK",
       "lat": 33.40949864054,
       "lng": -111.818477686865
+    },
+    {
+      "address": "2150 E Bell Rd Unit 1056, Phoenix, AZ 85022",
+      "price": 1850,
+      "beds": 2,
+      "baths": 2,
+      "sqft": 1158,
+      "status": "Active",
+      "type": "rent",
+      "photo": "https://cdn.resize.sparkplatform.com/az/1600x1200/true/20261216211856683784000000-o.jpg",
+      "url": "",
+      "deal": "Available now \u00b7 Gated community",
+      "lat": 33.640530042444,
+      "lng": -112.036216876218
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T17:56:04Z",
+  "updated": "2026-12-19T17:23:39Z",
   "listings": [
     {
       "city": "Glendale, AZ",
@@ -8,8 +8,8 @@
       "sqft": 1767,
       "photo": "https://photos.zillowstatic.com/fp/7029b4c3a9e35d9584ac63dc889dd177-cc_ft_1536.jpg",
       "yearCompleted": "",
-      "lat": 33.6766902,
-      "lng": -112.1438295
+      "lat": 33.676919499861,
+      "lng": -112.145183522309
     }
   ]
 }

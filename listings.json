@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T17:52:50Z",
+  "updated": "2026-12-27T18:17:24Z",
   "listings": [
     {
       "address": "1233 W 4th St Unit 2, Tempe, AZ 85281",
@@ -32,7 +32,7 @@
     {
       "address": "9035 N 11th St, Phoenix, AZ 85020",
       "price": 975,
-      "beds": 1,
+      "beds": 0,
       "baths": 1,
       "sqft": 450,
       "status": "Active",
@@ -434,6 +434,48 @@
       "deal": "Available January 1 \u00b7 Pets OK",
       "lat": 33.40949864054,
       "lng": -111.818477686865
+    },
+    {
+      "address": "9031 N 11th St, Phoenix, AZ 85020",
+      "price": 975,
+      "beds": 0,
+      "baths": 1,
+      "sqft": 0,
+      "status": "Active",
+      "type": "rent",
+      "photo": "https://lh3.googleusercontent.com/d/1-nx4xj51jOlDrPNYhcyRUdvdmeI0TVvt=w1600",
+      "url": "",
+      "deal": "",
+      "lat": 33.568831626026,
+      "lng": -112.059411729132
+    },
+    {
+      "address": "9033 N 11th St, Phoenix, AZ 85020",
+      "price": 1100,
+      "beds": 1,
+      "baths": 1,
+      "sqft": 0,
+      "status": "Active",
+      "type": "rent",
+      "photo": "https://lh3.googleusercontent.com/d/1gPd1p-IT4vBBCKSnvCw0EimWuSVXuznB=w1600",
+      "url": "",
+      "deal": "",
+      "lat": 33.568839529298,
+      "lng": -112.059411526777
+    },
+    {
+      "address": "551 S Hobson Unit 2, Mesa, AZ 85204",
+      "price": 950,
+      "beds": 1,
+      "baths": 1,
+      "sqft": 700,
+      "status": "Active",
+      "type": "rent",
+      "photo": "https://lh3.googleusercontent.com/d/1J76noMaMKpAkJSEdJVniv4xKx0mvCvL3=w1600",
+      "url": "",
+      "deal": "Available now \u00b7 Pets OK",
+      "lat": 33.404779559018,
+      "lng": -111.818388237161
     }
   ]
 }
